@@ -115,7 +115,7 @@ The application launched successfully, and the Student Registration screen was d
 
 **Screenshot**
 
-<img width="400" height="600" alt="1000159273" src="https://github.com/user-attachments/assets/4b53b976-a410-4b94-849f-452d3d6e6f76" />
+<img width="400" height="800" alt="1000159273" src="https://github.com/user-attachments/assets/4b53b976-a410-4b94-849f-452d3d6e6f76" />
 
 
 ---
@@ -151,7 +151,7 @@ All registration details were accepted successfully, and the application navigat
 
 **Screenshot**
 
-<img width="400" height="600" alt="1000159269" src="https://github.com/user-attachments/assets/6d73ffb0-39bb-43d8-af3d-756a01356467" />
+<img width="400" height="800" alt="1000159269" src="https://github.com/user-attachments/assets/6d73ffb0-39bb-43d8-af3d-756a01356467" />
 
 
 ---
@@ -188,7 +188,7 @@ The second activity displayed all registration details correctly, and the Back b
 
 **Screenshot**
 
-<img width="400" height="600" alt="1000159270" src="https://github.com/user-attachments/assets/9a712923-b317-4260-aa85-1e26d48df3cc" />
+<img width="400" height="800" alt="1000159270" src="https://github.com/user-attachments/assets/9a712923-b317-4260-aa85-1e26d48df3cc" />
 
 
 ## 🎯 Learning Outcomes
