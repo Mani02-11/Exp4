@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">RegisterInfo</string>
+
+    <string name="app_logo">Application Logo</string>
+
+    <string name="student_registration">Student Registration</string>
+
+    <string name="fill_details">Fill the details below</string>
+
+    <string name="full_name">Full Name</string>
+
+    <string name="usn">USN</string>
+
+    <string name="email">Email</string>
+
+    <string name="mobile">Mobile Number</string>
+
+    <string name="password">Password</string>
+
+    <string name="terms_conditions">I agree to Terms &amp; Conditions</string>
+
+    <string name="register">REGISTER</string>
+
+</resources>
