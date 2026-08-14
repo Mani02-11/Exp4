@@ -28,7 +28,6 @@ This application demonstrates communication between two Android activities using
 - Data Transfer Between Activities
 - Displays Registration Details
 - Course Selection using Spinner
-- Input Validation
 - Terms & Conditions Checkbox
 - Back Button Navigation
 
