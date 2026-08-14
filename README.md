@@ -213,13 +213,6 @@ The Toast message was displayed and navigation to the second activity was preven
 
 ---
 
-## 🎥 Demo Video
-
-https://github.com/your-username/your-repository/assets/video.mp4
-
-*(Replace the above link with your uploaded GitHub video URL.)*
-
----
 
 ## 🎯 Learning Outcomes
 
@@ -230,8 +223,3 @@ https://github.com/your-username/your-repository/assets/video.mp4
 - Performed input validation and handled user interactions.
 - Developed an Android application using Kotlin and Android Studio.
 
----
-
-## 📌 Conclusion
-
-This experiment successfully demonstrated activity navigation using Explicit Intents in Android. User registration details entered in the first activity were transferred to the second activity and displayed correctly. The implementation improved understanding of activity communication, intent-based data transfer, user interface design, and event handling in Android application development.
