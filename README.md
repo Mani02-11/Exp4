@@ -196,6 +196,5 @@ The second activity displayed all registration details correctly, and the Back b
 - Implemented Explicit Intents for activity navigation.
 - Passed data between activities using Intent Extras.
 - Designed user interfaces using XML.
-- Performed input validation and handled user interactions.
 - Developed an Android application using Kotlin and Android Studio.
 
